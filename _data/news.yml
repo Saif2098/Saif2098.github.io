@@ -1,6 +1,9 @@
 # News items shown on the home page sidebar.
 # The 4 most recent are shown; all appear on /allnews.
 # Each entry needs: date, headline
+- date: Dec 2026
+  headline: '<strong>Wireless Literacy: Building Mental Models for Reasoning About Everyday Wireless Systems</strong> accepted at <em>HotMobile 2027</em>.'
+
 # FoliaRT status as of November; HotMobile submission month confirmed by Saif.
 - date: Nov 2026
   headline: '<strong>FoliaRT</strong> is submitted to <em>ACM SenSys 2027</em>. <a href="/research/#foliart">[Research]</a>'
