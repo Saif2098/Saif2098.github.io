@@ -83,7 +83,7 @@ permalink: /research/
 <article class="proj-card" id="wiviz" markdown="0">
 <h3 class="proj-title">WiViz: Interactive Visualizations for Wireless Literacy</h3>
 <p class="proj-meta">
-<span class="proj-status">Submitted to ACM HotMobile 2027</span>
+<span class="proj-status">Accepted at ACM HotMobile 2027</span>
 <span class="proj-fact">HCI + Wireless</span>
 </p>
 
@@ -96,7 +96,7 @@ permalink: /research/
 <p class="proj-lead">Wireless interfaces usually show outcomes—signal bars, throughput, or coverage maps—but hide the physical mechanisms that produced them. <strong>WiViz</strong> is an interactive, mechanism-centered visualization system designed to help non-experts understand wireless propagation and reason about its behavior.</p>
 </div>
 <div class="proj-body">
-<p>The submitted paper, <em>Wireless Literacy: Building Mental Models for Reasoning About Everyday Wireless Systems</em>, introduces a broader research agenda spanning mechanistic understanding, operational reasoning, and understanding wireless capabilities. WiViz is an initial case study within this agenda, using Unity and Sionna RT to connect indoor propagation paths and signal animations to outcomes such as coverage and connectivity.</p>
+<p>The accepted paper, <em>Wireless Literacy: Building Mental Models for Reasoning About Everyday Wireless Systems</em>, introduces a broader research agenda spanning mechanistic understanding, operational reasoning, and understanding wireless capabilities. WiViz is an initial case study within this agenda, using Unity and Sionna RT to connect indoor propagation paths and signal animations to outcomes such as coverage and connectivity.</p>
 <p>In a preliminary <strong>24-participant study</strong>, WiViz supported <strong>80.6% mechanism-correct explanations versus 24.2% with heatmaps</strong> and <strong>87.5% decision accuracy versus 65.2%</strong>. The study also revealed misconceptions introduced by simplified representations, motivating abstractions that are understandable and physically faithful.</p>
 <p>I lead the current user-study design and evaluation and contribute to the Unity/Sionna RT implementation.</p>
 </div>
