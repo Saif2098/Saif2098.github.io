@@ -2,11 +2,11 @@
 # The 4 most recent are shown; all appear on /allnews.
 # Each entry needs: date, headline
 - date: Dec 2026
-  headline: '<strong>Wireless Literacy: Building Mental Models for Reasoning About Everyday Wireless Systems</strong> accepted at <em>HotMobile 2027</em>.'
+  headline: '<strong>Wireless Literacy: Building Mental Models for Reasoning About Everyday Wireless Systems</strong> accepted at <em>ACM HotMobile 2027</em>. <a href="/research/#wiviz">[Research]</a>'
 
 # FoliaRT status as of November; HotMobile submission month confirmed by Saif.
 - date: Nov 2026
-  headline: '<strong>FoliaRT</strong> is submitted to <em>ACM SenSys 2027</em>. <a href="/research/#foliart">[Research]</a>'
+  headline: '<strong>FoliaRT</strong> submitted to <em>ACM SenSys 2027</em>. <a href="/research/#foliart">[Research]</a>'
 
 - date: Oct 2026
   headline: '<strong>Wireless Literacy / WiViz</strong> submitted to <em>ACM HotMobile 2027</em>. <a href="/research/#wiviz">[Research]</a>'
@@ -20,14 +20,14 @@
 - date: Aug 2026
   headline: '<strong>RayNO (formerly PU-HNO)</strong> submitted to <em>NeurIPS 2026</em>; preprint available on <a href="https://arxiv.org/abs/2608.18495">arXiv</a>.'
 
-- date: April 2026
+- date: Apr 2026
   headline: '<strong>WiNeRF</strong> accepted at <em>EWSN 2026</em>. <a href="https://ewsn.org/file-repository/ewsn2026/ewsn26-final38.pdf">[Paper]</a>'
 
 - date: Feb 2025
   headline: 'Finalist, <em>Qualcomm Innovation Fellowship North America</em>.'
 
 - date: Nov 2024
-  headline: "Passed PhD qualifying exam and Advanced to Ph.D. candidacy."
+  headline: "Passed Ph.D. qualifying exam and advanced to Ph.D. candidacy."
 
 - date: Jan 2023
   headline: '<em>Ray Ozzie Computer Science Fellowship</em>, 2023&#8211;2024.'

@@ -21,7 +21,7 @@ Two settings this depends on, both already configured:
 - **Settings → Pages → Source** is *GitHub Actions*, not "deploy from a branch". It must stay that way — jekyll-scholar is not on GitHub Pages' built-in plugin allowlist, so the native builder would produce an **empty Publications page** while everything else looked fine.
 - The **`github-pages` environment** restricts deployments to `master`. Deploying from any other branch is rejected before the job starts (it fails with zero steps run, which looks mysterious if you don't know).
 
-Watch a deploy under the repo's **Actions** tab. After it goes green, the canary to check is that **Publications lists two papers under Accepted Publications and two under Under Review** — if jekyll-scholar didn't run, that page renders empty and nothing else looks wrong.
+Watch a deploy under the repo's **Actions** tab. After it goes green, the canary to check is that **Publications lists three papers under Accepted Publications and one under Under Review** — if jekyll-scholar didn't run, that page renders empty and nothing else looks wrong.
 
 ## Branches
 
@@ -64,18 +64,18 @@ Now compare `:4000` (live) against `:4001` (experiment) side by side. Merge with
 
 ```yaml
 - date: Aug 2026
-  headline: '<strong>PU-HNO</strong> submitted to <em>NeurIPS 2026</em>.'
+  headline: '<strong>RayNO</strong> submitted to <em>NeurIPS 2026</em>.'
 ```
 
 The home page shows the newest four with a "See all news" link; `/allnews.html` shows every one.
 
 ### Add a publication
 
-`assets/ref.bib`. Use `@inproceedings` for the Conference section and `@unpublished` for Under Review. Alongside standard BibTeX fields, this site understands eight of its own:
+`assets/ref.bib`. Use `@inproceedings` for the Accepted Publications section and `@unpublished` for Under Review. Alongside standard BibTeX fields, this site understands nine of its own:
 
 | Field | Purpose |
 |---|---|
-| `venue` | Short venue shown above the title, e.g. `ACM EWSN '26` |
+| `venue` | Short venue shown above the title, e.g. `EWSN '26` |
 | `status` | Grey note beside it, e.g. `Submitted to NeurIPS 2026` |
 | `topics` | Comma-separated tags shown as chips |
 | `image` | Filename in `images/publications/` for the thumbnail |
@@ -83,10 +83,11 @@ The home page shows the newest four with a "See all news" link; `/allnews.html` 
 | `code` | Absolute URL for a Code button |
 | `award` | Renders an accent badge, e.g. `Best Paper` |
 | `slides` | Site-relative path to talk slides, e.g. `papers/talks/….pdf`, for a Slides button |
+| `coprimary` | Number of leading authors who are co-primary, e.g. `2`; adds `*` markers and a footnote |
 
 For `@unpublished`, omit PDF, DOI, and arXiv fields unless a public artifact is approved. Use `status` for the submission venue and standard `note` for submission status and contribution notes. Once a preprint is accepted, move it to `@inproceedings` and keep the ID in the standard `eprint` field (with `archivePrefix = {arXiv}`) instead — on a published entry `doi` builds a doi.org link. The Under Review heading hides itself when there are none.
 
-> **These eight are presentation-only.** The BibTeX dialog strips them before you copy, so nobody ends up with `image = {...}` in their `.bib`. If you add another display field, add its name to `PRESENTATION_FIELDS` in `assets/js/site.js` — and see the JavaScript note below.
+> **These nine are presentation-only.** The BibTeX dialog strips them before you copy, so nobody ends up with `image = {...}` in their `.bib`. If you add another display field, add its name to `PRESENTATION_FIELDS` in `assets/js/site.js` — and see the JavaScript note below.
 
 Your name is bolded automatically from `scholar.last_name` / `first_name` in `_config.yml`.
 
@@ -98,7 +99,7 @@ Your name is bolded automatically from `scholar.last_name` / `first_name` in `_c
 
 `_pages/research.md`. Copy an existing `<article class="proj-card">` block. Entries are numbered automatically — don't hardcode numbers.
 
-To add a figure, drop a `<figure class="proj-figure">` **directly above** the `.proj-lead` paragraph; it floats right and the prose wraps around it. Two projects have `<!-- TODO: project image -->` placeholders waiting for artwork.
+To add a figure, drop a `<figure class="proj-figure">` **directly above** the `.proj-lead` paragraph; it floats right and the prose wraps around it.
 
 ### Edit page text
 
@@ -116,7 +117,7 @@ Delete the `notice="…"` part to hide the banner entirely.
 
 `_config.yml`. Every link is guarded by an empty-string check, so **blanking a value removes it everywhere at once** — hero, footer, and the JSON-LD `sameAs` in `_includes/head.html`.
 
-`google_scholar` is currently blank on purpose, pending a real profile. Paste the URL there and the link returns in all three places.
+`google_scholar` is the exception: it shows only in the footer and the JSON-LD `sameAs`, and is deliberately left out of the hero.
 
 `accent_color` now feeds **only** `favicon.svg` (which is Liquid-templated, initials and all). The site's real palette lives in `_sass/base/_variables.scss`.
 

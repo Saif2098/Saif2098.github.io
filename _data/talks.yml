@@ -2,7 +2,7 @@
 # Each entry needs: date, venue, title. Optional: location, image (in
 # images/publications/), slides (PDF path), slides_pptx, paper (URL).
 - date: Sep 17, 2026
-  venue: ACM EWSN ’26
+  venue: EWSN ’26
   location: Dresden, Germany
   title: 'WiNeRF: Measurement Constrained Radiance Fields for Actionable Wireless Channel Modeling'
   image: winerf-ewsn2026-talk.jpg

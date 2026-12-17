@@ -36,7 +36,7 @@ permalink: /research/
 </article>
 
 <article class="proj-card" id="canopytwin" markdown="0">
-<h3 class="proj-title" id="foliart">FoliaRT: Reusable Neural Electromagnetic Canopy Modeling for Wireless Ray Tracing</h3>
+<h3 class="proj-title" id="foliart">FoliaRT: A Reusable Neural Electromagnetic Canopy Model for Sub-6 GHz Wireless Ray Tracing</h3>
 <p class="proj-meta">
 <span class="proj-status">Submitted to ACM SenSys 2027</span>
 <span class="proj-fact">Wireless digital twins</span>
@@ -71,7 +71,7 @@ permalink: /research/
 </div>
 
 <div class="proj-body">
-<p>I contributed to <strong>dataset generation and model development</strong>. The model achieved <strong>3.47 dB RMSE</strong> and <strong>0.82 outage F1</strong> against high-fidelity references. In one downstream access-point-placement experiment on a <strong>10,000 m² floorplan</strong>, using the RayNO prediction resulted in approximately <strong>92 Mbps</strong> throughput compared with <strong>16 Mbps</strong> using a CNN prediction, despite relatively similar image-similarity scores.</p>
+<p>I developed <strong>propagation-aware model components</strong> and generated the <strong>multi-fidelity Sionna RT datasets</strong> used for training and evaluation. The model achieved <strong>3.47 dB RMSE</strong> and <strong>0.82 outage F1</strong> against high-fidelity references. In one downstream access-point-placement experiment on a <strong>10,000 m² floorplan</strong>, using the RayNO prediction resulted in approximately <strong>92 Mbps</strong> throughput compared with <strong>16 Mbps</strong> using a CNN prediction, despite relatively similar image-similarity scores.</p>
 </div>
 
 <div class="proj-actions">
@@ -83,7 +83,7 @@ permalink: /research/
 <article class="proj-card" id="wiviz" markdown="0">
 <h3 class="proj-title">WiViz: Interactive Visualizations for Wireless Literacy</h3>
 <p class="proj-meta">
-<span class="proj-status">Accepted at ACM HotMobile 2027</span>
+<span class="proj-status">ACM HotMobile 2027</span>
 <span class="proj-fact">HCI + Wireless</span>
 </p>
 
@@ -98,16 +98,16 @@ permalink: /research/
 <div class="proj-body">
 <p>The accepted paper, <em>Wireless Literacy: Building Mental Models for Reasoning About Everyday Wireless Systems</em>, introduces a broader research agenda spanning mechanistic understanding, operational reasoning, and understanding wireless capabilities. WiViz is an initial case study within this agenda, using Unity and Sionna RT to connect indoor propagation paths and signal animations to outcomes such as coverage and connectivity.</p>
 <p>In a preliminary <strong>24-participant study</strong>, WiViz supported <strong>80.6% mechanism-correct explanations versus 24.2% with heatmaps</strong> and <strong>87.5% decision accuracy versus 65.2%</strong>. The study also revealed misconceptions introduced by simplified representations, motivating abstractions that are understandable and physically faithful.</p>
-<p>I lead the current user-study design and evaluation and contribute to the Unity/Sionna RT implementation.</p>
 </div>
 
 <div class="proj-actions">
+<a href="https://youtu.be/xzJiBFbx3kM" target="_blank" class="btn-pill btn-website">Video</a>
 <a href="https://isens.cs.illinois.edu/projects/invisibleWireless" target="_blank" class="btn-pill btn-website">Group Project Page</a>
-<a href="https://immerse.illinois.edu/symposium-posters/82376" target="_blank" class="btn-pill btn-bib">Poster</a>
+<a href="https://immerse.illinois.edu/symposium-posters/82376" target="_blank" class="btn-pill btn-website">Demo</a>
 </div>
 <!-- The iSens page covers the group's visualization research broadly rather than
      WiViz specifically, so it is labelled as the group project page, not as WiViz.
-     The IMMERSE link is a symposium poster; it was previously mislabelled "Demo". -->
+     The IMMERSE page itself is titled "Demo - WiViz". -->
 </article>
 
 ## Earlier Research

@@ -28,6 +28,7 @@ each part can be styled and scanned independently.
     {% if entry.author %}
     <p class="pub-authors">
       {%- assign names = entry.author | split: ' and ' -%}
+      {%- assign coprimary = entry.coprimary | plus: 0 -%}
       {%- for n in names -%}
         {%- assign parts = n | split: ', ' -%}
         {%- if parts.size > 1 -%}
@@ -37,13 +38,11 @@ each part can be styled and scanned independently.
         {%- endif -%}
         {%- assign me = site.scholar.first_name[0] | append: ' ' | append: site.scholar.last_name -%}
         {%- if who == me -%}<strong>{{ who }}</strong>{%- else -%}{{ who }}{%- endif -%}
+        {%- if forloop.index <= coprimary -%}<sup>*</sup>{%- endif -%}
         {%- unless forloop.last -%}, {% endunless -%}
       {%- endfor -%}
+      {%- if coprimary > 0 -%}<br><small><sup>*</sup>Co-primary authors (equal contribution)</small>{%- endif -%}
     </p>
-    {% endif %}
-
-    {% if entry.type == "unpublished" and entry.note contains "co-primary" %}
-    <p class="pub-authors">{{ entry.note | remove: entry.status | remove_first: ". " }}</p>
     {% endif %}
 
     {% assign bibtest = false %}
